@@ -1,3 +1,5 @@
+
+
 # Dan Koe Article Validator
 
 A Claude skill that validates and edits your articles to match Dan Koe's distinctive writing style.
@@ -28,7 +30,7 @@ This skill encodes that voice so your content can match it.
 
 ### Option 1: Quick Install (Recommended)
 
-1. **Download** the `dan-koe-validator.skill` file from this repo
+1. **Download** the `SKILL.md` file from this repo
 2. **Open** [claude.ai](https://claude.ai)
 3. **Create or open a Project:**
    - Click the **☰ menu** (top left)
@@ -39,7 +41,7 @@ This skill encodes that voice so your content can match it.
    - Or click **"Project knowledge"** in the sidebar
 5. **Upload the skill:**
    - Click **"Add content"** or drag and drop
-   - Select `dan-koe-validator.skill`
+   - Select `SKILL.md`
    - Wait for upload to complete
 6. **Done.** Start a new conversation in the project and ask Claude to validate your content.
 
